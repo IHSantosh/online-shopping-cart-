@@ -198,5 +198,5 @@ TOTAL: Rs.9700
 
 *An interactive, styled version of this project is in `techshop_store.html` — open it in any browser.*
 
-> © Prashant Bhattarai — All Rights Reserved
+> © IHSantosh  	 — All Rights Reserved
 # online-shopping-cart-

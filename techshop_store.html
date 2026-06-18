@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechShop — Higher-Order Methods Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="logo">
+          <span class="tech">Tech</span><span class="shop">Shop</span>
+        </div>
+        <span class="pill js">javascript</span>
+        <span class="pill">find · filter · map · reduce · forEach</span>
+      </header>
+      <p class="subtitle">
+        Click <b style="color: var(--js)">Add</b> on a product — watch five
+        higher-order methods build your order in real time.
+      </p>
+
+      <div class="grid">
+        <!-- LEFT: products -->
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Available Products</h2>
+            <span class="method-tag tag-filter">filter()</span>
+          </div>
+          <div class="products" id="products"></div>
+          <p class="note" id="filter-note"></p>
+        </section>
+
+        <!-- RIGHT: cart -->
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Your Cart</h2>
+            <span class="method-tag tag-foreach">forEach()</span>
+          </div>
+          <div id="cart">
+            <p class="empty">Your cart is empty — add a product to begin.</p>
+          </div>
+          <div class="total-row">
+            <span class="lbl">reduce() → TOTAL</span>
+            <span class="amt" id="total">Rs.0</span>
+          </div>
+        </section>
+      </div>
+
+      <footer>© Prashant Bhattarai — All Rights Reserved</footer>
+    </div>
+    <script src="scripts.js" defer></script>
+  </body>
+</html>

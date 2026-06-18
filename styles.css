@@ -1,0 +1,305 @@
+:root {
+  --navy-900: #070b22;
+  --navy-800: #0c1334;
+  --navy-700: #141d47;
+  --navy-600: #1b2659;
+  --line: #283a73;
+  --text: #e9ecff;
+  --muted: #97a1d4;
+  --js: #f7df1e; /* JavaScript yellow */
+  --css: #3b82f6; /* CSS blue */
+  --html: #f0652f; /* HTML orange */
+  --cyan: #2dd4bf; /* secondary */
+  --danger: #ff6b81;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background:
+    radial-gradient(
+      900px 500px at 85% -10%,
+      rgba(247, 223, 30, 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px 500px at 0% 110%,
+      rgba(45, 212, 191, 0.1),
+      transparent 55%
+    ),
+    var(--navy-900);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 40px 20px 24px;
+  line-height: 1.5;
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  animation: rise 0.6s ease both;
+}
+.logo {
+  font-family: "Sora", sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: -0.5px;
+}
+.logo .tech {
+  color: var(--text);
+}
+.logo .shop {
+  color: var(--js);
+}
+.pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+}
+.pill.js {
+  color: var(--navy-900);
+  background: var(--js);
+  border-color: var(--js);
+}
+.subtitle {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 4px 0 28px;
+}
+
+/* ---------- Layout ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 820px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--navy-800), var(--navy-700));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  animation: rise 0.6s ease both;
+}
+.panel:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.panel-head h2 {
+  font-family: "Sora", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+.method-tag {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+.tag-filter {
+  color: var(--cyan);
+  background: rgba(45, 212, 191, 0.12);
+}
+.tag-find {
+  color: var(--css);
+  background: rgba(59, 130, 246, 0.14);
+}
+.tag-mapred {
+  color: var(--js);
+  background: rgba(247, 223, 30, 0.12);
+}
+.tag-foreach {
+  color: var(--html);
+  background: rgba(240, 101, 47, 0.14);
+}
+
+/* ---------- Product cards ---------- */
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 460px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: var(--navy-600);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--js);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+.card .name {
+  font-weight: 600;
+  font-size: 15px;
+}
+.card .stock {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: var(--muted);
+}
+.card .price {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--js);
+  margin-top: auto;
+}
+
+.add-btn {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+  padding: 9px;
+  cursor: pointer;
+  background: var(--js);
+  color: var(--navy-900);
+  transition:
+    transform 0.1s ease,
+    filter 0.15s ease;
+}
+.add-btn:hover {
+  filter: brightness(1.08);
+}
+.add-btn:active {
+  transform: scale(0.96);
+}
+
+.note {
+  color: var(--muted);
+  font-size: 12.5px;
+  margin-top: 16px;
+  font-family: "JetBrains Mono", monospace;
+}
+.note b {
+  color: var(--cyan);
+}
+
+/* ---------- Cart / receipt ---------- */
+.empty {
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+  padding: 28px 0;
+}
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--line);
+  animation: rise 0.3s ease both;
+}
+.line .l-name {
+  font-size: 14px;
+}
+.line .l-qty {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-left: 8px;
+}
+.line .l-sub {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 500;
+  color: var(--text);
+}
+.line .rm {
+  background: none;
+  border: none;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  line-height: 1;
+}
+
+.total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 2px solid var(--line);
+}
+.total-row .lbl {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--muted);
+}
+.total-row .amt {
+  font-family: "Sora", sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--cyan);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: 32px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  font-family: "JetBrains Mono", monospace;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -2,7 +2,7 @@
 
 A beginner-friendly walkthrough of JavaScript's five most-used higher-order array methods — `find`, `filter`, `map`, `reduce`, and `forEach` — built around a real online-store checkout.
 
-> © Prashant Bhattarai — All Rights Reserved
+> © IHSantosh	 — All Rights Reserved
 
 ---
 
